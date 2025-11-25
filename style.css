@@ -1,0 +1,82 @@
+
+
+/*header{
+    background-color: aqua;
+    color: black;
+   
+    
+}
+
+
+}
+
+.presentation{
+    background-color: lightblue;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+.qualite{
+    background-color: lightgreen;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+p{
+    font-size: 15px;
+    line-height: 1.6;
+    display: flex;
+}*/
+div{
+    
+    align-items: center;
+    justify-content: center;
+    navigation: none;
+   
+    display: flex;
+}
+div a{
+   
+    /*  justify-content: space-between;*/
+   
+    justify-items: right; /*pour mettre les liens a droite*/
+    padding: 15px 30px; /*pour mettre l'espace entre les liens*/
+
+   /*text-decoration: none;pour  ne pas souligner mes liens*/
+    background-image: url(image/bg.jpg);
+
+     
+}
+h1,h2{
+    color: rgb(3, 80, 5);
+    font-size: 20px;
+    font-family:serif sans-serif;
+
+}
+body{
+    background-color: rgb(221, 199, 199);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    color: rgb(20, 21, 23);
+}
+tr,th{
+    border: 1px solid black;
+}
+#Objectifs{
+    color: blueviolet;
+}
+#p1{
+    color: rgb(185, 120, 21);
+}
+#Emploidutemps{
+    color: blue;
+}
+.titre{
+    color: coral;
+    font-size: 15px;
+}
+#maphoto{
+    
+    height: 350px;    
+}
